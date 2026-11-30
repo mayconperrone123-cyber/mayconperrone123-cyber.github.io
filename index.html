@@ -193,6 +193,42 @@ footer {
   .skill-grid { grid-template-columns: 1fr; }
 }
 </style>
+<style>
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.projeto-card {
+  overflow: hidden;
+}
+
+.projeto-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.projeto-card h3 {
+  margin-top: 16px;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.projeto-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .projetos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -295,6 +331,27 @@ footer {
       </article>
     </div>
   </div>
+<div class="projetos-grid">
+
+  <article class="projeto-card">
+    <img src="fachada-luxuosa.webp" alt="Fachada residencial contemporânea">
+    <h3>Residência Contemporânea</h3>
+    <p>Estudo de fachada e composição arquitetônica.</p>
+  </article>
+
+  <article class="projeto-card">
+    <img src="Fachada Luxuosa ao Entardecer.webp" alt="Projeto residencial ao entardecer">
+    <h3>Fachada Luxuosa</h3>
+    <p>Estudo de arquitetura residencial.</p>
+  </article>
+
+  <article class="projeto-card">
+    <img src="Casa contemporânea com Lamborghini e jardim iluminado.webp" alt="Casa contemporânea com jardim iluminado">
+    <h3>Casa Contemporânea</h3>
+    <p>Projeto residencial com paisagismo e iluminação.</p>
+  </article>
+
+</div>
 </section>
 
 <section class="quote">
